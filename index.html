@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Public messaging information, consent terms, and privacy policy for Auto Course Register."
+    />
+    <title>Auto Course Register | Messaging Information</title>
+    <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Auto Course Register home">
+        <img src="assets/app-icon.svg" alt="" width="38" height="38" />
+        <span>Auto Course Register</span>
+      </a>
+      <nav aria-label="Page navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#sms-consent">SMS consent</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow">Personal notification utility</p>
+          <h1>Course registration alerts that require human approval</h1>
+          <p class="lede">
+            Auto Course Register is a privately operated tool that monitors configured course
+            availability and alerts its owner when a registration session needs manual attention.
+            It is not a marketing service and does not send messages to the public.
+          </p>
+          <div class="status-line">
+            <span class="status-dot" aria-hidden="true"></span>
+            Transactional alerts only
+          </div>
+        </div>
+        <div class="alert-preview" aria-label="Example alert">
+          <div class="preview-heading">
+            <span>Example notification</span>
+            <span class="preview-time">Now</span>
+          </div>
+          <p>
+            Auto Course Register alert: Your registration session needs Duo approval. Open Duo
+            Mobile and review the sign-in request. Reply STOP to opt out.
+          </p>
+          <div class="preview-meta">
+            <span>One intended recipient</span>
+            <span>Security alert</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Purpose</p>
+          <h2>How the notification service works</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span class="step-number">01</span>
+            <h3>The owner configures a course</h3>
+            <p>The private application watches only the courses selected by its sole user.</p>
+          </article>
+          <article>
+            <span class="step-number">02</span>
+            <h3>Manual action is required</h3>
+            <p>
+              If a registration attempt reaches a Duo authentication prompt, the process pauses
+              and waits for the owner.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">03</span>
+            <h3>An alert is delivered</h3>
+            <p>
+              The application sends a transactional SMS or call to the phone number the owner
+              explicitly entered.
+            </p>
+          </article>
+        </div>
+        <p class="disclaimer">
+          Auto Course Register does not bypass authentication, approve Duo requests, guarantee
+          course enrollment, or represent Duo Security or Twilio.
+        </p>
+      </section>
+
+      <section id="sms-consent" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Consent</p>
+          <h2>SMS notification enrollment</h2>
+          <p>
+            Enrollment is available only inside the owner-operated private application. The user
+            provides their own mobile number and must actively enable SMS notifications.
+          </p>
+        </div>
+
+        <div class="consent-demo" aria-label="Example of the consent control used by the application">
+          <div>
+            <p class="demo-label">Consent example</p>
+            <label class="consent-control">
+              <input type="checkbox" id="consent-checkbox" />
+              <span>
+                I agree to receive transactional course-registration and authentication alerts
+                from Auto Course Register at the number I provided.
+              </span>
+            </label>
+            <p class="fine-print">
+              Message frequency varies and is expected to be low. Message and data rates may
+              apply. Reply STOP to cancel or HELP for help. Consent is not a condition of purchase.
+            </p>
+          </div>
+          <div class="consent-state" id="consent-state" aria-live="polite">Not enrolled</div>
+        </div>
+
+        <div class="policy-grid">
+          <article>
+            <h3>Who receives messages</h3>
+            <p>
+              Only the application owner or another person who directly entered and verified
+              their own number. Purchased, rented, or third-party contact lists are never used.
+            </p>
+          </article>
+          <article>
+            <h3>Message frequency</h3>
+            <p>
+              Messages are event-triggered and sent only when configured automation needs timely
+              manual attention. There are no recurring promotional campaigns.
+            </p>
+          </article>
+          <article>
+            <h3>Stopping messages</h3>
+            <p>
+              Reply <strong>STOP</strong> to opt out. The recipient can also disable SMS alerts or
+              remove their number from the private application at any time.
+            </p>
+          </article>
+          <article>
+            <h3>Getting help</h3>
+            <p>
+              Reply <strong>HELP</strong> for assistance or use the contact address listed below.
+              Carrier message and data rates may apply.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy" class="section-band legal-section">
+        <div class="section-heading">
+          <p class="eyebrow">Privacy</p>
+          <h2>Privacy policy</h2>
+          <p>Effective June 24, 2026</p>
+        </div>
+        <div class="legal-copy">
+          <h3>Information collected</h3>
+          <p>
+            The application stores the phone number and alert preferences voluntarily entered by
+            its user. Operational records may include alert timestamps and delivery status needed
+            to diagnose the service.
+          </p>
+
+          <h3>How information is used</h3>
+          <p>
+            Phone information is used solely to deliver requested transactional alerts concerning
+            course-registration activity or authentication requests.
+          </p>
+
+          <h3>Information sharing</h3>
+          <p>
+            Mobile information is not sold, rented, or shared with third parties for marketing or
+            promotional purposes. Information is provided to communications infrastructure
+            providers, such as Twilio and telecommunications carriers, only as necessary to
+            deliver the requested message or call.
+          </p>
+
+          <h3>Retention and security</h3>
+          <p>
+            Information is retained only while needed to operate the alert service or meet legal
+            obligations. Reasonable technical safeguards are used, but no electronic system can
+            guarantee absolute security.
+          </p>
+
+          <h3>User choices</h3>
+          <p>
+            The user may disable alerts, remove their phone number, or request deletion of stored
+            information by contacting the operator. SMS consent is not transferred or shared.
+          </p>
+        </div>
+      </section>
+
+      <section id="terms" class="content-section legal-section">
+        <div class="section-heading">
+          <p class="eyebrow">Terms</p>
+          <h2>Messaging terms</h2>
+        </div>
+        <div class="legal-copy">
+          <p>
+            By enabling SMS alerts, the user authorizes Auto Course Register to send automated
+            transactional text messages to the number supplied. Message frequency varies.
+            Message and data rates may apply. Reply STOP to cancel and HELP for assistance.
+          </p>
+          <p>
+            Alerts are provided on a best-effort basis. Delivery may be delayed or prevented by
+            carrier, network, device, account, or third-party service conditions. The user remains
+            responsible for reviewing authentication requests and completing registration steps.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Questions or privacy requests</h2>
+          <p>
+            This service is operated as a personal sole-proprietor project. Contact the operator
+            for messaging support, privacy questions, or deletion requests.
+          </p>
+        </div>
+        <a class="contact-button" href="mailto:REPLACE_WITH_YOUR_EMAIL@example.com">
+          REPLACE_WITH_YOUR_EMAIL@example.com
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Auto Course Register</span>
+      <span>Independent personal project</span>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
